@@ -7,13 +7,6 @@
     "error": "Website 403"
   },
   {
-    "brand": "EDEKA",
-    "countryCode": "DE",
-    "officialPage": "https://www.edeka.de/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
     "brand": "Intermarché",
     "countryCode": "FR",
     "officialPage": "https://www.intermarche.com/",
@@ -31,15 +24,8 @@
     "brand": "Tata Motors",
     "countryCode": "IN",
     "officialPage": "https://cars.tatamotors.com/",
-    "id": "UCNmgKwY9b4MoE04ZFrIWGVw",
-    "url": "https://www.youtube.com/@tata.cars.official",
-    "title": "TATA.CARS - YouTube",
-    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNmgKwY9b4MoE04ZFrIWGVw",
-    "region": "Asia",
-    "checkedAt": "2026-11-29T20:27:00.157Z",
-    "discoveryMethod": "official-website-link",
-    "countryBasis": "official-channel-market",
-    "status": "needs-country-review"
+    "status": "retry",
+    "error": "Website 403"
   },
   {
     "brand": "AIS",
@@ -50,7 +36,7 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-11-29T20:27:00.157Z",
+    "checkedAt": "2026-12-01T01:53:39.468Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
@@ -60,7 +46,7 @@
     "countryCode": "IN",
     "officialPage": "https://www.jio.com/",
     "status": "retry",
-    "error": "fetch failed"
+    "error": "The operation was aborted due to timeout"
   },
   {
     "brand": "Woolworths",
