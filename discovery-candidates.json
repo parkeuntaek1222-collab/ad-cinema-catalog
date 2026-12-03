@@ -1,13 +1,5 @@
 [
   {
-    "brand": "Renault",
-    "countryCode": "FR",
-    "officialPage": "https://www.renault.fr/",
-    "url": "https://www.youtube.com/user/renaultfrance",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
     "brand": "Carrefour",
     "countryCode": "FR",
     "officialPage": "https://www.carrefour.fr/",
@@ -15,51 +7,11 @@
     "error": "Website 403"
   },
   {
-    "brand": "EDEKA",
-    "countryCode": "DE",
-    "officialPage": "https://www.edeka.de/",
-    "url": "https://www.youtube.com/@edeka",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
     "brand": "Intermarché",
     "countryCode": "FR",
     "officialPage": "https://www.intermarche.com/",
     "status": "retry",
     "error": "Website 403"
-  },
-  {
-    "brand": "Lidl",
-    "countryCode": "DE",
-    "officialPage": "https://www.lidl.de/",
-    "url": "https://www.youtube.com/lidl",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "DE",
-    "officialPage": "https://www.ikea.com/de/de/",
-    "url": "https://www.youtube.com/user/IKEAdeutschland",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "IN",
-    "officialPage": "https://www.samsung.com/in/",
-    "url": "https://www.youtube.com/user/Samsungmobileindia",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "IN",
-    "officialPage": "https://www.samsung.com/in/",
-    "url": "https://www.youtube.com/channel/UClu5bSQwA6D9uat64pGt3FQ",
-    "status": "retry",
-    "error": "fetch failed"
   },
   {
     "brand": "Amul",
@@ -72,127 +24,29 @@
     "brand": "Tata Motors",
     "countryCode": "IN",
     "officialPage": "https://cars.tatamotors.com/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "IT",
-    "officialPage": "https://www.ikea.com/it/it/",
-    "url": "https://www.youtube.com/user/IKEAitalia",
-    "status": "retry",
-    "error": "fetch failed"
+    "id": "UCNmgKwY9b4MoE04ZFrIWGVw",
+    "url": "https://www.youtube.com/@tata.cars.official",
+    "title": "TATA.CARS - YouTube",
+    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNmgKwY9b4MoE04ZFrIWGVw",
+    "region": "Asia",
+    "checkedAt": "2026-12-03T07:05:05.589Z",
+    "discoveryMethod": "official-website-link",
+    "countryBasis": "official-channel-market",
+    "status": "needs-country-review"
   },
   {
     "brand": "AIS",
     "countryCode": "TH",
     "officialPage": "https://www.ais.th/",
+    "id": "UCyWwBrArC078HbZF1Ax0hdg",
     "url": "https://www.youtube.com/user/AISChannel",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "NL",
-    "officialPage": "https://www.ikea.com/nl/nl/",
-    "url": "https://www.youtube.com/user/IKEAnederland",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Gojek",
-    "countryCode": "ID",
-    "officialPage": "https://www.gojek.com/id-id/",
-    "url": "https://www.youtube.com/channel/UCmlKSK0OKn_B3oPwElW4n5w",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "SE",
-    "officialPage": "https://www.ikea.com/se/sv/",
-    "url": "https://www.youtube.com/user/IKEASWE",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "VN",
-    "officialPage": "https://www.samsung.com/vn/",
-    "url": "https://www.youtube.com/user/SamsungVietnam",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "MY",
-    "officialPage": "https://www.samsung.com/my/",
-    "url": "https://www.youtube.com/SamsungMalaysia",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "ES",
-    "officialPage": "https://www.ikea.com/es/es/",
-    "url": "https://www.youtube.com/IKEASpain",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "SG",
-    "officialPage": "https://www.samsung.com/sg/",
-    "url": "https://www.youtube.com/SamsungSingapore",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Telstra",
-    "countryCode": "AU",
-    "officialPage": "https://www.telstra.com.au/",
-    "url": "https://www.youtube.com/user/TelstraCorp",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Telkomsel",
-    "countryCode": "ID",
-    "officialPage": "https://www.telkomsel.com/",
-    "url": "https://www.youtube.com/user/telkomsel",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Toyota",
-    "countryCode": "AU",
-    "officialPage": "https://www.toyota.com.au/",
-    "url": "https://www.youtube.com/user/ToyotaAust",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "BR",
-    "officialPage": "https://www.samsung.com/br/",
-    "url": "https://www.youtube.com/SamsungMobileBrasil",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "BR",
-    "officialPage": "https://www.samsung.com/br/",
-    "url": "https://www.youtube.com/user/SamsungMobileBrasil",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Jio",
-    "countryCode": "IN",
-    "officialPage": "https://www.jio.com/",
-    "status": "retry",
-    "error": "The operation was aborted due to timeout"
+    "title": "AIS - YouTube",
+    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
+    "region": "Asia",
+    "checkedAt": "2026-12-03T07:05:05.589Z",
+    "discoveryMethod": "official-website-link",
+    "countryBasis": "official-channel-market",
+    "status": "needs-country-review"
   },
   {
     "brand": "Woolworths",
@@ -221,109 +75,5 @@
     "officialPage": "https://www.natura.com.br/",
     "status": "retry",
     "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "MX",
-    "officialPage": "https://www.samsung.com/mx/",
-    "url": "https://www.youtube.com/user/samsungfunclub",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "ZA",
-    "officialPage": "https://www.samsung.com/za/",
-    "url": "https://www.youtube.com/user/samsungblog",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "TR",
-    "officialPage": "https://www.samsung.com/tr/",
-    "url": "https://www.youtube.com/samsungturkiye",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "AR",
-    "officialPage": "https://www.samsung.com/ar/",
-    "url": "https://www.youtube.com/user/SamsungArgentina",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "AR",
-    "officialPage": "https://www.samsung.com/ar/",
-    "url": "https://www.youtube.com/samsungargentina",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CL",
-    "officialPage": "https://www.samsung.com/cl/",
-    "url": "https://www.youtube.com/SamsungChile",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CL",
-    "officialPage": "https://www.samsung.com/cl/",
-    "url": "https://www.youtube.com/channel/UChGjPs2DJpo3Fq6vHTcu8VA",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "TW",
-    "officialPage": "https://www.samsung.com/tw/",
-    "url": "https://www.youtube.com/twsamsung",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "PL",
-    "officialPage": "https://www.samsung.com/pl/",
-    "url": "https://www.youtube.com/user/samsungpolska",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "PL",
-    "officialPage": "https://www.samsung.com/pl/",
-    "url": "https://www.youtube.com/samsungpolska",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "MTN",
-    "countryCode": "ZA",
-    "officialPage": "https://www.mtn.co.za/",
-    "url": "https://www.youtube.com/user/MTNza",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CA",
-    "officialPage": "https://www.samsung.com/ca/",
-    "url": "https://www.youtube.com/user/SamsungCanada",
-    "status": "retry",
-    "error": "fetch failed"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CA",
-    "officialPage": "https://www.samsung.com/ca/",
-    "url": "https://www.youtube.com/SamsungCanada",
-    "status": "retry",
-    "error": "fetch failed"
   }
 ]
