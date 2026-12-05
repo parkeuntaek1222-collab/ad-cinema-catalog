@@ -28,20 +28,6 @@
     "error": "Website 403"
   },
   {
-    "brand": "IKEA",
-    "countryCode": "IT",
-    "officialPage": "https://www.ikea.com/it/it/",
-    "id": "UCf7X9b7GeXusw9z67eYdLcg",
-    "url": "https://www.youtube.com/user/ikeacanada",
-    "title": "IKEA Canada - YouTube",
-    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf7X9b7GeXusw9z67eYdLcg",
-    "region": "Europe",
-    "checkedAt": "2026-12-04T07:51:10.487Z",
-    "discoveryMethod": "official-website-link",
-    "countryBasis": "official-channel-market",
-    "status": "needs-country-review"
-  },
-  {
     "brand": "AIS",
     "countryCode": "TH",
     "officialPage": "https://www.ais.th/",
@@ -50,7 +36,7 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-04T07:51:10.487Z",
+    "checkedAt": "2026-12-05T20:23:57.368Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
