@@ -7,6 +7,13 @@
     "error": "Website 403"
   },
   {
+    "brand": "EDEKA",
+    "countryCode": "DE",
+    "officialPage": "https://www.edeka.de/",
+    "status": "retry",
+    "error": "Website 403"
+  },
+  {
     "brand": "Intermarché",
     "countryCode": "FR",
     "officialPage": "https://www.intermarche.com/",
@@ -36,7 +43,21 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-06T20:25:44.853Z",
+    "checkedAt": "2026-12-08T01:54:56.531Z",
+    "discoveryMethod": "official-website-link",
+    "countryBasis": "official-channel-market",
+    "status": "needs-country-review"
+  },
+  {
+    "brand": "IKEA",
+    "countryCode": "NL",
+    "officialPage": "https://www.ikea.com/nl/nl/",
+    "id": "UCVyks2GwjsozP_r3Ge7yf3g",
+    "url": "https://www.youtube.com/user/IKEAswitzerland",
+    "title": "IKEA Switzerland - YouTube",
+    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyks2GwjsozP_r3Ge7yf3g",
+    "region": "Europe",
+    "checkedAt": "2026-12-08T01:54:56.531Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
