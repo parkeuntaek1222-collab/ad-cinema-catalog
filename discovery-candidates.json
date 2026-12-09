@@ -43,21 +43,7 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-08T01:54:56.531Z",
-    "discoveryMethod": "official-website-link",
-    "countryBasis": "official-channel-market",
-    "status": "needs-country-review"
-  },
-  {
-    "brand": "IKEA",
-    "countryCode": "NL",
-    "officialPage": "https://www.ikea.com/nl/nl/",
-    "id": "UCVyks2GwjsozP_r3Ge7yf3g",
-    "url": "https://www.youtube.com/user/IKEAswitzerland",
-    "title": "IKEA Switzerland - YouTube",
-    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyks2GwjsozP_r3Ge7yf3g",
-    "region": "Europe",
-    "checkedAt": "2026-12-08T01:54:56.531Z",
+    "checkedAt": "2026-12-09T03:42:52.778Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
@@ -67,7 +53,7 @@
     "countryCode": "AU",
     "officialPage": "https://www.woolworths.com.au/",
     "status": "retry",
-    "error": "Website 403"
+    "error": "Website 503"
   },
   {
     "brand": "McDonald’s",
