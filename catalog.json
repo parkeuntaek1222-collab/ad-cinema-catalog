@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:10:49.980Z",
+  "generatedAt": "2026-12-12T05:49:34.579Z",
   "policy": {
     "maxAgeDays": 30,
     "minViews": 1000,
@@ -201,8 +201,8 @@
       "id": "gwOtElmMaO4",
       "title": "Introducing Galaxy Book6 | Samsung",
       "date": "2026-12-01T05:31:58+00:00",
-      "views": 45837,
-      "viewsCheckedAt": "2026-12-11T09:10:49.980Z",
+      "views": 46143,
+      "viewsCheckedAt": "2026-12-12T05:49:34.579Z",
       "countryCode": "IN",
       "region": "Asia",
       "countryBasis": "official-channel-market",
@@ -212,9 +212,9 @@
       "source": "https://www.youtube.com/watch?v=gwOtElmMaO4",
       "sourceType": "official",
       "dateBasis": "published",
-      "viewGain": 276,
+      "viewGain": 306,
       "viewsPerHour": 15,
-      "growthWindowHours": 18.79
+      "growthWindowHours": 20.65
     },
     {
       "id": "zbUQPIL-bEM",
@@ -334,8 +334,8 @@
       "id": "Sp54mxnWjUM",
       "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
       "date": "2026-11-12T08:00:35+00:00",
-      "views": 6007922,
-      "viewsCheckedAt": "2026-12-11T09:10:49.980Z",
+      "views": 6047369,
+      "viewsCheckedAt": "2026-12-12T05:49:34.579Z",
       "countryCode": null,
       "region": "Global",
       "countryBasis": "global",
@@ -345,9 +345,9 @@
       "source": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
       "sourceType": "official",
       "dateBasis": "published",
-      "viewGain": 44615,
-      "viewsPerHour": 2375,
-      "growthWindowHours": 18.79
+      "viewGain": 39447,
+      "viewsPerHour": 1911,
+      "growthWindowHours": 20.65
     }
   ]
 }
