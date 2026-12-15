@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://www.youtube.com/@VisitLondonOfficial",
+    "brand": "Visit London",
+    "exampleVideo": "QipqHciEaIQ",
+    "evidenceUrl": "https://marcommnews.com/london-partners-unveils-around-every-corner-a-new-brand-platform-with-two-campaigns-to-attract-international-visitors-and-investors/",
+    "status": "needs-official-and-country-review",
+    "discoveryMethod": "editorial-campaign",
+    "checkedAt": "2026-12-15T10:00:15.314Z"
+  },
+  {
     "brand": "Carrefour",
     "countryCode": "FR",
     "officialPage": "https://www.carrefour.fr/",
@@ -31,15 +40,8 @@
     "brand": "Tata Motors",
     "countryCode": "IN",
     "officialPage": "https://cars.tatamotors.com/",
-    "id": "UCNmgKwY9b4MoE04ZFrIWGVw",
-    "url": "https://www.youtube.com/@tata.cars.official",
-    "title": "TATA.CARS - YouTube",
-    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNmgKwY9b4MoE04ZFrIWGVw",
-    "region": "Asia",
-    "checkedAt": "2026-12-13T13:19:12.116Z",
-    "discoveryMethod": "official-website-link",
-    "countryBasis": "official-channel-market",
-    "status": "needs-country-review"
+    "status": "retry",
+    "error": "Website 403"
   },
   {
     "brand": "AIS",
@@ -50,17 +52,10 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-13T13:19:12.116Z",
+    "checkedAt": "2026-12-15T10:00:15.314Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
-  },
-  {
-    "brand": "Jio",
-    "countryCode": "IN",
-    "officialPage": "https://www.jio.com/",
-    "status": "retry",
-    "error": "fetch failed"
   },
   {
     "brand": "Woolworths",
