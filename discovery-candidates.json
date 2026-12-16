@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://www.youtube.com/@VisitLondonOfficial",
-    "brand": "Visit London",
-    "exampleVideo": "QipqHciEaIQ",
-    "evidenceUrl": "https://marcommnews.com/london-partners-unveils-around-every-corner-a-new-brand-platform-with-two-campaigns-to-attract-international-visitors-and-investors/",
-    "status": "needs-official-and-country-review",
-    "discoveryMethod": "editorial-campaign",
-    "checkedAt": "2026-12-15T10:00:15.314Z"
-  },
-  {
     "brand": "Carrefour",
     "countryCode": "FR",
     "officialPage": "https://www.carrefour.fr/",
@@ -28,6 +19,13 @@
     "officialPage": "https://www.intermarche.com/",
     "status": "retry",
     "error": "Website 403"
+  },
+  {
+    "brand": "Lidl",
+    "countryCode": "DE",
+    "officialPage": "https://www.lidl.de/",
+    "status": "retry",
+    "error": "fetch failed"
   },
   {
     "brand": "Amul",
@@ -52,7 +50,7 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-15T10:00:15.314Z",
+    "checkedAt": "2026-12-16T17:07:14.727Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
@@ -82,6 +80,13 @@
     "brand": "Natura",
     "countryCode": "BR",
     "officialPage": "https://www.natura.com.br/",
+    "status": "retry",
+    "error": "Website 403"
+  },
+  {
+    "brand": "Spark",
+    "countryCode": "NZ",
+    "officialPage": "https://www.spark.co.nz/",
     "status": "retry",
     "error": "Website 403"
   }
