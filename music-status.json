@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T05:39:18.631Z",
+  "checkedAt": "2026-12-20T12:52:45.848Z",
   "sourceMode": "youtube-trending-only",
   "sources": 0,
   "healthy": 0,
@@ -74,7 +74,7 @@
     {
       "region": "LK",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "NP",
@@ -94,7 +94,7 @@
     {
       "region": "GB",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "FR",
@@ -124,7 +124,7 @@
     {
       "region": "IT",
       "ok": true,
-      "qualified": 28
+      "qualified": 27
     },
     {
       "region": "SE",
@@ -134,7 +134,7 @@
     {
       "region": "NO",
       "ok": true,
-      "qualified": 15
+      "qualified": 14
     },
     {
       "region": "DK",
@@ -209,7 +209,7 @@
     {
       "region": "BR",
       "ok": true,
-      "qualified": 26
+      "qualified": 27
     },
     {
       "region": "CO",
@@ -234,7 +234,7 @@
     {
       "region": "AR",
       "ok": true,
-      "qualified": 29
+      "qualified": 30
     },
     {
       "region": "CL",
@@ -319,7 +319,7 @@
     {
       "region": "AU",
       "ok": true,
-      "qualified": 27
+      "qualified": 26
     },
     {
       "region": "NZ",
@@ -339,7 +339,7 @@
     {
       "region": "RS",
       "ok": true,
-      "qualified": 23
+      "qualified": 24
     },
     {
       "region": "KZ",
@@ -354,12 +354,12 @@
     {
       "region": "AM",
       "ok": true,
-      "qualified": 27
+      "qualified": 28
     },
     {
       "region": "AZ",
       "ok": true,
-      "qualified": 28
+      "qualified": 27
     },
     {
       "region": "GE",
@@ -369,7 +369,7 @@
     {
       "region": "KH",
       "ok": true,
-      "qualified": 24
+      "qualified": 25
     },
     {
       "region": "LA",
@@ -389,7 +389,7 @@
     {
       "region": "BY",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "CY",
@@ -404,7 +404,7 @@
     {
       "region": "HR",
       "ok": true,
-      "qualified": 24
+      "qualified": 23
     },
     {
       "region": "LI",
@@ -414,7 +414,7 @@
     {
       "region": "LT",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "LU",
@@ -519,7 +519,7 @@
     {
       "region": "LB",
       "ok": true,
-      "qualified": 28
+      "qualified": 29
     },
     {
       "region": "OM",
@@ -529,7 +529,7 @@
     {
       "region": "QA",
       "ok": true,
-      "qualified": 24
+      "qualified": 23
     },
     {
       "region": "YE",
@@ -539,12 +539,12 @@
     {
       "region": "LY",
       "ok": true,
-      "qualified": 26
+      "qualified": 27
     },
     {
       "region": "TN",
       "ok": true,
-      "qualified": 27
+      "qualified": 28
     },
     {
       "region": "ZW",
@@ -557,15 +557,15 @@
       "qualified": 28
     }
   ],
-  "chartTracks": 1742,
+  "chartTracks": 1740,
   "genres": {
     "requests": 35,
-    "classified": 1453,
-    "unclassified": 289,
+    "classified": 1442,
+    "unclassified": 298,
     "failedBatches": 0
   },
-  "tracks": 1742,
-  "playableTracks": 1742,
+  "tracks": 1740,
+  "playableTracks": 1740,
   "countries": [
     "AE",
     "AM",
