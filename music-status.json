@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:40:59.240Z",
+  "checkedAt": "2026-12-20T05:39:18.631Z",
   "sourceMode": "youtube-trending-only",
   "sources": 0,
   "healthy": 0,
@@ -14,7 +14,7 @@
     {
       "region": "JP",
       "ok": true,
-      "qualified": 16
+      "qualified": 17
     },
     {
       "region": "IN",
@@ -99,7 +99,7 @@
     {
       "region": "FR",
       "ok": true,
-      "qualified": 28
+      "qualified": 29
     },
     {
       "region": "DE",
@@ -134,17 +134,17 @@
     {
       "region": "NO",
       "ok": true,
-      "qualified": 16
+      "qualified": 15
     },
     {
       "region": "DK",
       "ok": true,
-      "qualified": 16
+      "qualified": 15
     },
     {
       "region": "FI",
       "ok": true,
-      "qualified": 21
+      "qualified": 20
     },
     {
       "region": "CH",
@@ -214,7 +214,7 @@
     {
       "region": "CO",
       "ok": true,
-      "qualified": 29
+      "qualified": 30
     },
     {
       "region": "MX",
@@ -324,7 +324,7 @@
     {
       "region": "NZ",
       "ok": true,
-      "qualified": 26
+      "qualified": 24
     },
     {
       "region": "JM",
@@ -484,7 +484,7 @@
     {
       "region": "PY",
       "ok": true,
-      "qualified": 28
+      "qualified": 27
     },
     {
       "region": "SV",
@@ -519,7 +519,7 @@
     {
       "region": "LB",
       "ok": true,
-      "qualified": 29
+      "qualified": 28
     },
     {
       "region": "OM",
@@ -557,15 +557,15 @@
       "qualified": 28
     }
   ],
-  "chartTracks": 1738,
+  "chartTracks": 1742,
   "genres": {
     "requests": 35,
-    "classified": 1444,
-    "unclassified": 294,
+    "classified": 1453,
+    "unclassified": 289,
     "failedBatches": 0
   },
-  "tracks": 1738,
-  "playableTracks": 1738,
+  "tracks": 1742,
+  "playableTracks": 1742,
   "countries": [
     "AE",
     "AM",
