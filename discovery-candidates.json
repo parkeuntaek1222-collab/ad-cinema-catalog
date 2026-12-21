@@ -1,12 +1,21 @@
 [
   {
+    "url": "https://www.youtube.com/@snapdragon",
+    "brand": "Snapdragon",
+    "exampleVideo": "vPMGbY2ppiQ",
+    "evidenceUrl": "https://marcommnews.com/emotion-studios-launchesjamme-jamme-campaign-for-qualcomms-snapdragon-featuring-formula-1s-kimi-antonelli/",
+    "status": "needs-official-and-country-review",
+    "discoveryMethod": "editorial-campaign",
+    "checkedAt": "2026-12-21T15:01:23.170Z"
+  },
+  {
     "url": "https://www.youtube.com/@Porsche",
     "brand": "Porsche",
     "exampleVideo": "k32v3O0Jt-c",
     "evidenceUrl": "https://marcommnews.com/porsche-revisits-iconic-commercial-more-than-20-years-later-bringing-back-original-child-actor-for-cinematic-holiday-film/",
     "status": "needs-official-and-country-review",
     "discoveryMethod": "editorial-campaign",
-    "checkedAt": "2026-12-20T12:04:16.963Z"
+    "checkedAt": "2026-12-21T15:01:23.170Z"
   },
   {
     "url": "https://www.youtube.com/@hippiecrap2005",
@@ -15,7 +24,7 @@
     "evidenceUrl": "https://marcommnews.com/porsche-revisits-iconic-commercial-more-than-20-years-later-bringing-back-original-child-actor-for-cinematic-holiday-film/",
     "status": "needs-official-and-country-review",
     "discoveryMethod": "editorial-campaign",
-    "checkedAt": "2026-12-20T12:04:16.963Z"
+    "checkedAt": "2026-12-21T15:01:23.170Z"
   },
   {
     "brand": "Carrefour",
@@ -68,7 +77,7 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-20T12:04:16.963Z",
+    "checkedAt": "2026-12-21T15:01:23.170Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
