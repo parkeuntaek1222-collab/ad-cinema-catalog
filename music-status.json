@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T23:32:58.243Z",
+  "checkedAt": "2026-12-23T06:33:04.667Z",
   "sourceMode": "youtube-trending-only",
   "sources": 0,
   "healthy": 0,
@@ -19,7 +19,7 @@
     {
       "region": "IN",
       "ok": true,
-      "qualified": 28
+      "qualified": 27
     },
     {
       "region": "VN",
@@ -49,7 +49,7 @@
     {
       "region": "TW",
       "ok": true,
-      "qualified": 29
+      "qualified": 30
     },
     {
       "region": "HK",
@@ -199,7 +199,7 @@
     {
       "region": "TR",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "RU",
@@ -234,12 +234,12 @@
     {
       "region": "AR",
       "ok": true,
-      "qualified": 29
+      "qualified": 28
     },
     {
       "region": "CL",
       "ok": true,
-      "qualified": 29
+      "qualified": 28
     },
     {
       "region": "PE",
@@ -319,7 +319,7 @@
     {
       "region": "AU",
       "ok": true,
-      "qualified": 26
+      "qualified": 28
     },
     {
       "region": "NZ",
@@ -459,7 +459,7 @@
     {
       "region": "BO",
       "ok": true,
-      "qualified": 26
+      "qualified": 27
     },
     {
       "region": "CR",
@@ -539,7 +539,7 @@
     {
       "region": "LY",
       "ok": true,
-      "qualified": 25
+      "qualified": 26
     },
     {
       "region": "TN",
@@ -549,7 +549,7 @@
     {
       "region": "ZW",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "PG",
@@ -557,15 +557,15 @@
       "qualified": 28
     }
   ],
-  "chartTracks": 1747,
+  "chartTracks": 1745,
   "genres": {
     "requests": 35,
-    "classified": 1443,
-    "unclassified": 304,
+    "classified": 1436,
+    "unclassified": 309,
     "failedBatches": 0
   },
-  "tracks": 1747,
-  "playableTracks": 1747,
+  "tracks": 1745,
+  "playableTracks": 1745,
   "countries": [
     "AE",
     "AM",
