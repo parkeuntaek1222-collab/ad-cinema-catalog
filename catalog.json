@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:52:09.238Z",
+  "generatedAt": "2026-12-24T05:58:22.542Z",
   "policy": {
     "maxAgeDays": 30,
     "minViews": 1000,
@@ -220,8 +220,8 @@
       "id": "Q2eF0qvfVss",
       "title": "\"Donut\". An Audi driving experience short film.​",
       "date": "2026-12-09T11:00:01+00:00",
-      "views": 4588,
-      "viewsCheckedAt": "2026-12-23T22:52:09.238Z",
+      "views": 4604,
+      "viewsCheckedAt": "2026-12-24T05:58:22.542Z",
       "countryCode": null,
       "region": "Global",
       "countryBasis": "global",
@@ -231,9 +231,9 @@
       "source": "https://www.youtube.com/watch?v=Q2eF0qvfVss",
       "sourceType": "official",
       "dateBasis": "published",
-      "viewGain": 32,
-      "viewsPerHour": 3,
-      "growthWindowHours": 9.22
+      "viewGain": 16,
+      "viewsPerHour": 2,
+      "growthWindowHours": 7.1
     },
     {
       "id": "RKafe3YDnWg",
