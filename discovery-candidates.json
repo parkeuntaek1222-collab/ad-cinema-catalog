@@ -1,5 +1,32 @@
 [
   {
+    "url": "https://www.youtube.com/@snapdragon",
+    "brand": "Snapdragon",
+    "exampleVideo": "vPMGbY2ppiQ",
+    "evidenceUrl": "https://marcommnews.com/emotion-studios-launchesjamme-jamme-campaign-for-qualcomms-snapdragon-featuring-formula-1s-kimi-antonelli/",
+    "status": "needs-official-and-country-review",
+    "discoveryMethod": "editorial-campaign",
+    "checkedAt": "2026-12-25T13:38:03.162Z"
+  },
+  {
+    "url": "https://www.youtube.com/@Porsche",
+    "brand": "Porsche",
+    "exampleVideo": "k32v3O0Jt-c",
+    "evidenceUrl": "https://marcommnews.com/porsche-revisits-iconic-commercial-more-than-20-years-later-bringing-back-original-child-actor-for-cinematic-holiday-film/",
+    "status": "needs-official-and-country-review",
+    "discoveryMethod": "editorial-campaign",
+    "checkedAt": "2026-12-25T13:38:03.162Z"
+  },
+  {
+    "url": "https://www.youtube.com/@hippiecrap2005",
+    "brand": "hippiecrap2005",
+    "exampleVideo": "4oGZF-Il7-M",
+    "evidenceUrl": "https://marcommnews.com/porsche-revisits-iconic-commercial-more-than-20-years-later-bringing-back-original-child-actor-for-cinematic-holiday-film/",
+    "status": "needs-official-and-country-review",
+    "discoveryMethod": "editorial-campaign",
+    "checkedAt": "2026-12-25T13:38:03.162Z"
+  },
+  {
     "brand": "Carrefour",
     "countryCode": "FR",
     "officialPage": "https://www.carrefour.fr/",
@@ -28,13 +55,6 @@
     "error": "fetch failed"
   },
   {
-    "brand": "Samsung",
-    "countryCode": "IN",
-    "officialPage": "https://www.samsung.com/in/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
     "brand": "Amul",
     "countryCode": "IN",
     "officialPage": "https://amul.com/",
@@ -45,15 +65,8 @@
     "brand": "Tata Motors",
     "countryCode": "IN",
     "officialPage": "https://cars.tatamotors.com/",
-    "id": "UCNmgKwY9b4MoE04ZFrIWGVw",
-    "url": "https://www.youtube.com/@tata.cars.official",
-    "title": "TATA.CARS - YouTube",
-    "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNmgKwY9b4MoE04ZFrIWGVw",
-    "region": "Asia",
-    "checkedAt": "2026-12-24T05:57:43.881Z",
-    "discoveryMethod": "official-website-link",
-    "countryBasis": "official-channel-market",
-    "status": "needs-country-review"
+    "status": "retry",
+    "error": "Website 403"
   },
   {
     "brand": "AIS",
@@ -64,45 +77,10 @@
     "title": "AIS - YouTube",
     "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyWwBrArC078HbZF1Ax0hdg",
     "region": "Asia",
-    "checkedAt": "2026-12-24T05:57:43.881Z",
+    "checkedAt": "2026-12-25T13:38:03.162Z",
     "discoveryMethod": "official-website-link",
     "countryBasis": "official-channel-market",
     "status": "needs-country-review"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "VN",
-    "officialPage": "https://www.samsung.com/vn/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "MY",
-    "officialPage": "https://www.samsung.com/my/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "SG",
-    "officialPage": "https://www.samsung.com/sg/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "BR",
-    "officialPage": "https://www.samsung.com/br/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Jio",
-    "countryCode": "IN",
-    "officialPage": "https://www.jio.com/",
-    "status": "retry",
-    "error": "fetch failed"
   },
   {
     "brand": "Woolworths",
@@ -116,7 +94,7 @@
     "countryCode": "AU",
     "officialPage": "https://mcdonalds.com.au/",
     "status": "retry",
-    "error": "The operation was aborted due to timeout"
+    "error": "Website 403"
   },
   {
     "brand": "Itaú",
@@ -129,62 +107,6 @@
     "brand": "Natura",
     "countryCode": "BR",
     "officialPage": "https://www.natura.com.br/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "MX",
-    "officialPage": "https://www.samsung.com/mx/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "ZA",
-    "officialPage": "https://www.samsung.com/za/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "TR",
-    "officialPage": "https://www.samsung.com/tr/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "AR",
-    "officialPage": "https://www.samsung.com/ar/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CL",
-    "officialPage": "https://www.samsung.com/cl/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "TW",
-    "officialPage": "https://www.samsung.com/tw/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "PL",
-    "officialPage": "https://www.samsung.com/pl/",
-    "status": "retry",
-    "error": "Website 403"
-  },
-  {
-    "brand": "Samsung",
-    "countryCode": "CA",
-    "officialPage": "https://www.samsung.com/ca/",
     "status": "retry",
     "error": "Website 403"
   }
