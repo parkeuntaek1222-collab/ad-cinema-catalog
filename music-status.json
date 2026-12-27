@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T06:34:41.093Z",
+  "checkedAt": "2026-12-27T13:58:50.284Z",
   "sourceMode": "youtube-trending-only",
   "sources": 0,
   "healthy": 0,
@@ -34,12 +34,12 @@
     {
       "region": "PH",
       "ok": true,
-      "qualified": 27
+      "qualified": 26
     },
     {
       "region": "TH",
       "ok": true,
-      "qualified": 25
+      "qualified": 24
     },
     {
       "region": "MY",
@@ -59,7 +59,7 @@
     {
       "region": "SG",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "PK",
@@ -69,7 +69,7 @@
     {
       "region": "BD",
       "ok": true,
-      "qualified": 29
+      "qualified": 30
     },
     {
       "region": "LK",
@@ -84,17 +84,17 @@
     {
       "region": "US",
       "ok": true,
-      "qualified": 24
+      "qualified": 25
     },
     {
       "region": "CA",
       "ok": true,
-      "qualified": 23
+      "qualified": 24
     },
     {
       "region": "GB",
       "ok": true,
-      "qualified": 22
+      "qualified": 23
     },
     {
       "region": "FR",
@@ -139,7 +139,7 @@
     {
       "region": "DK",
       "ok": true,
-      "qualified": 21
+      "qualified": 22
     },
     {
       "region": "FI",
@@ -199,7 +199,7 @@
     {
       "region": "TR",
       "ok": true,
-      "qualified": 25
+      "qualified": 26
     },
     {
       "region": "RU",
@@ -354,12 +354,12 @@
     {
       "region": "AM",
       "ok": true,
-      "qualified": 26
+      "qualified": 25
     },
     {
       "region": "AZ",
       "ok": true,
-      "qualified": 24
+      "qualified": 23
     },
     {
       "region": "GE",
@@ -369,7 +369,7 @@
     {
       "region": "KH",
       "ok": true,
-      "qualified": 25
+      "qualified": 26
     },
     {
       "region": "LA",
@@ -554,18 +554,18 @@
     {
       "region": "PG",
       "ok": true,
-      "qualified": 24
+      "qualified": 25
     }
   ],
-  "chartTracks": 1738,
+  "chartTracks": 1731,
   "genres": {
     "requests": 35,
     "classified": 1425,
-    "unclassified": 313,
+    "unclassified": 306,
     "failedBatches": 0
   },
-  "tracks": 1738,
-  "playableTracks": 1738,
+  "tracks": 1731,
+  "playableTracks": 1731,
   "countries": [
     "AE",
     "AM",
