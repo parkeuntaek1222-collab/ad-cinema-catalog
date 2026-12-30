@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:30:31.753Z",
+  "generatedAt": "2026-12-30T06:12:00.966Z",
   "policy": {
     "maxAgeDays": 30,
     "minViews": 1000,
@@ -11,8 +11,8 @@
       "id": "rQSttYjVq0U",
       "title": "Introducing the XBOX Wireless Controller - Lunar New Year Special Edition",
       "date": "2026-12-29T17:00:19+00:00",
-      "views": 80306,
-      "viewsCheckedAt": "2026-12-29T23:30:31.753Z",
+      "views": 114676,
+      "viewsCheckedAt": "2026-12-30T06:12:00.966Z",
       "countryCode": "US",
       "region": "NorthAmerica",
       "countryBasis": "official-channel-market",
@@ -22,9 +22,9 @@
       "source": "https://www.youtube.com/watch?v=rQSttYjVq0U",
       "sourceType": "official",
       "dateBasis": "published",
-      "viewGain": null,
-      "viewsPerHour": null,
-      "growthWindowHours": null
+      "viewGain": 34370,
+      "viewsPerHour": 5136,
+      "growthWindowHours": 6.69
     },
     {
       "id": "JxTOReSDtsk",
