@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:34:04.123Z",
+  "generatedAt": "2026-12-31T06:09:47.767Z",
   "policy": {
     "maxAgeDays": 30,
     "minViews": 1000,
@@ -366,44 +366,6 @@
       "dateBasis": "published",
       "viewGain": 8,
       "viewsPerHour": 1,
-      "growthWindowHours": 9.37
-    },
-    {
-      "id": "wB6hx9qGmmw",
-      "title": "日清のどん兵衛CM「そば食べてほしくて 篇」15秒 / 吉岡里帆",
-      "date": "2026-12-01T00:01:01+00:00",
-      "views": 14706761,
-      "viewsCheckedAt": "2026-12-30T23:34:04.123Z",
-      "countryCode": "JP",
-      "region": "Asia",
-      "countryBasis": "official-channel-market",
-      "brand": "Nissin",
-      "market": "일본",
-      "channelId": "UC_Mqb6toM3tO8aAD6Q5HXvA",
-      "source": "https://www.youtube.com/watch?v=wB6hx9qGmmw",
-      "sourceType": "official",
-      "dateBasis": "published",
-      "viewGain": 104426,
-      "viewsPerHour": 11146,
-      "growthWindowHours": 9.37
-    },
-    {
-      "id": "xIx2Pb1kiDM",
-      "title": "日清のどん兵衛CM「そば食べてほしくて 篇」30秒 / 吉岡里帆",
-      "date": "2026-12-01T00:00:32+00:00",
-      "views": 435967,
-      "viewsCheckedAt": "2026-12-30T23:34:04.123Z",
-      "countryCode": "JP",
-      "region": "Asia",
-      "countryBasis": "official-channel-market",
-      "brand": "Nissin",
-      "market": "일본",
-      "channelId": "UC_Mqb6toM3tO8aAD6Q5HXvA",
-      "source": "https://www.youtube.com/watch?v=xIx2Pb1kiDM",
-      "sourceType": "official",
-      "dateBasis": "published",
-      "viewGain": 1047,
-      "viewsPerHour": 112,
       "growthWindowHours": 9.37
     }
   ]
